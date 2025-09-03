@@ -22,5 +22,5 @@ NFT Collections
 Links
 	•	🌐 [Website](https://neoxcoin.github.io/)
 	•	📷 [Instagram](https://instagram.com/NeoX_Official)
-	•	🐦 [X / Twitter](https://x.com/XDennis)
+	•	🐦 [X / Twitter](https://x.com/XDenniswong )
 	•	🎨 [OpenSea](https://opensea.io/)
