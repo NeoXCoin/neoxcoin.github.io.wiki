@@ -65,7 +65,7 @@ NeoX makes use of the following key technologies:
 *   **Responsive Web Design:** Optimized for both mobile and desktop devices.
 
 ### Links
-*   🌐 [Website](https://neoxcoin.io/)
-*   📷 [Instagram](https://www.instagram.com/neoxcoin/)
-*   🐦 [X / Twitter](https://x.com/neoxcoin)
-*   🎨 [OpenSea](https://opensea.io/)
+*   🌐 [Website](https://neoxcoin.github.io/)
+*   📷 [Instagram](https://www.instagram.com/neox__official)
+*   🐦 [X / Twitter](https://x.com/neox__official)
+*   🎨 [OpenSea](https://opensea.io/NeoX_Coin)
