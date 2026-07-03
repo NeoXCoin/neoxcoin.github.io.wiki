@@ -1,16 +1,16 @@
 # Home
 
-Welcome to the NeoX Wiki — the official knowledge hub for the project. Here you can quickly understand what NeoX is about.
+Welcome to the NXC (NeoX Coin) Wiki — the official knowledge hub for the project. Here you can quickly understand what NeoX is about.
 
-### About NeoX
-NeoX is a decentralized Web3 ecosystem built on Base Mainnet, combining digital art, blockchain gaming, and metaverse-style interactive experiences under a unified brand. The ecosystem includes the NeoX Coin (NXC) utility token, curated NFT series, an HTML5 arcade-style game, and AI-enhanced multimedia projects.
+### About NXC (NeoX Coin)
+NeoX is a decentralized Web3 ecosystem built on Base Mainnet, combining digital art, blockchain gaming, and metaverse-style interactive experiences under a unified brand. The ecosystem includes the NXC (NeoX Coin) utility token, curated NFT series, an HTML5 arcade-style game, and AI-enhanced multimedia projects.
 
 ### History
 NeoX originally began as a creative digital art project and gradually expanded to integrate blockchain technology, NFTs, and interactive media. Over time, the project evolved from one-off artworks into a more coherent on-chain universe, experimenting with collectibles, gaming, and metaverse scenes.
 
-In 2025, the NeoX Coin (NXC) was officially launched on Base Mainnet as the utility token of the ecosystem, marking NeoX’s transition into a broader Web3 environment spanning NFTs, game experiences, and virtual exhibition spaces.
+In 2025, the NXC (NeoX Coin) was officially launched on Base Mainnet as the utility token of the ecosystem, marking NeoX’s transition into a broader Web3 environment spanning NFTs, game experiences, and virtual exhibition spaces.
 
-### NeoX Coin (NXC)
+### NXC (NeoX Coin)
 NXC is the utility token of the NeoX ecosystem and is deployed on Base Mainnet (L2). It is designed to support participation across current and future NeoX experiences, with potential roles in collectibles, in-game utilities, and metaverse interactions.
 
 *   **Contract Address (Base):** `0x9C17fDa33CBEe4aE3768252Fd62156034F42B40B`
@@ -44,7 +44,7 @@ Beyond pure aesthetics, these NFTs act as foundational assets across the NeoX un
 In 2026, NeoX is expanding its brand storytelling through AI-assisted cinematic micro-films and multi-media narrative projects. These short-form digital series leverage generative AI tools for visual world-building, scriptwriting, and localized voiceovers, creating an immersive lore that directly connects NeoX assets to a sci-fi universe.
 
 **Upcoming Narrative Project: *NeoX: The Chrono-Fracture***
-*   **The Premise:** Set in a semi-dystopian, neon-drenched cyber city where "Time" has become a fragmented currency, a rogue digital archivist utilizes *NeoX Coins (NXC)* to unlock encrypted historical archives hidden inside the *Abstract Realms*.
+*   **The Premise:** Set in a semi-dystopian, neon-drenched cyber city where "Time" has become a fragmented currency, a rogue digital archivist utilizes *NXC (NeoX Coin)* to unlock encrypted historical archives hidden inside the *Abstract Realms*.
 *   **NFT Ecosystem Tie-Ins:**
     *   Characters in the films will wear and interact with visual elements directly adapted from the **NeoX Van Gogh Visions** and **Timekeeper** NFT series.
     *   *Interactive Storytelling:* NFT holders may unlock alternative endings or behind-the-scenes concept art prompts via the official portal.
@@ -65,7 +65,7 @@ NeoX makes use of the following key technologies:
 *   **Responsive Web Design:** Optimized for both mobile and desktop devices.
 
 ### Links
-*   🌐 [Website](https://neoxcoin.github.io/)
+*   🌐 [Website](https://neoxcoin.io/)
 *   📷 [Instagram](https://www.instagram.com/neox__official)
 *   🐦 [X / Twitter](https://x.com/neox__official)
 *   🎨 [OpenSea](https://opensea.io/NeoX_Coin)
